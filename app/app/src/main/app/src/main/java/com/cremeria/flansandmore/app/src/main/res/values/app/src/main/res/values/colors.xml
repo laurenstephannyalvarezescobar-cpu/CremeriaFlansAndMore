@@ -1,0 +1,12 @@
+<resources>
+    <!-- El azul turquesa del fondo del logo -->
+    <color name="colorPrimary">#00B4D8</color>
+    <!-- Un tono más oscuro del turquesa para contrastes -->
+    <color name="colorPrimaryDark">#0083A0</color>
+    <!-- El rosa del borde del logo para resaltados -->
+    <color name="colorAccent">#F4728B</color>
+    <!-- Fondo blanco para que todo se vea limpio -->
+    <color name="colorFondo">#FFFFFF</color>
+    <!-- El marrón oscuro de las letras "Flans & More" -->
+    <color name="colorTexto">#4A1209</color>
+</resources>
